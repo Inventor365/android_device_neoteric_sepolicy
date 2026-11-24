@@ -3,3 +3,6 @@ system_public_prop(pih_disable_prop)
 
 # Tethering
 system_internal_prop(device_config_tethering_prop)
+
+# Spoofing custom props
+system_internal_prop(custom_version_prop)

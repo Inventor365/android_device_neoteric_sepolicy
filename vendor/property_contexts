@@ -3,3 +3,6 @@ vendor.camera.remapid      u:object_r:vendor_camera_remapid_prop:s0
 
 # lmkd properties
 ro.vendor.lmk.             u:object_r:vendor_lmkd_prop:s0
+
+# KeyMint retry timer property
+vendor.keymint.retry_timer u:object_r:vendor_keymint_retry_timer_prop:s0

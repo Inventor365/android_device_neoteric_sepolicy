@@ -1,1 +1,2 @@
 set_prop(vendor_init, vendor_lmkd_prop)
+set_prop(vendor_init, vendor_keymint_retry_timer_prop)
